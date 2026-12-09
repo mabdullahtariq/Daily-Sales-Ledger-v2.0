@@ -4,9 +4,9 @@
 
 # Daily Sales Ledger & Business Reporting System
 
-**A C++17 / Qt 6 desktop application that turns daily sales records into business insight.**
+**A C++ / Qt 6 desktop application that turns daily sales records into business insight.**
 
-![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Qt 6](https://img.shields.io/badge/Qt-6%20Widgets%20%2B%20Charts-41CD52?logo=qt&logoColor=white)
 ![CMake](https://img.shields.io/badge/build-CMake-064F8C?logo=cmake&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%2011-0078D6?logo=windows&logoColor=white)
