@@ -38,8 +38,8 @@
 
 ## Overview
 
-Daily Sales Ledger started as a menu-driven C++ console program for recording sales. Version 2
-re-engineers it into a **layered application**:
+Daily Sales Ledger started as a menu-driven Python console program for recording sales. Version 2
+re-engineered in C++ with a Qt 6 desktop interface:
 
 - a **shared C++ backend** (business rules, reporting, CSV storage) with no user-interface code,
 - a **Qt 6 desktop app** with a dark dashboard, transaction management, reports and charts,
