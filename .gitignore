@@ -1,0 +1,29 @@
+# Build output
+build/
+build-*/
+out/
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.pdb
+
+# Your real data stays private (sample data in data/ is tracked)
+sales.csv
+!data/*.csv
+!tests/*.csv
+
+# Editor files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.vs/
+*.user
+
+# Release packages (attach the zip to a GitHub Release instead)
+dist/
+*.csv.bak
+*.csv.tmp
+backups/

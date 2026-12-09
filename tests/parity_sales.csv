@@ -1,0 +1,11 @@
+SalesID,SalesDate,ItemName,Quantity,UnitPrice,PaymentMethod,TotalAmount
+1,2025-11-01,Tea,10,80.00,Cash,800.00
+2,2025-11-01,Coffee,2,350.00,Card,700.00
+3,2025-11-02,Samosa,12,60.00,Cash,720.00
+4,2025-11-02,tea,5,80.00,Other,400.00
+5,2025-11-15,Chicken Biryani,3,550.00,Card,1650.00
+6,2025-12-01,Coffee,4,350.00,Cash,1400.00
+7,2025-12-01,Mineral Water,6,100.00,Cash,600.00
+8,2025-12-03,Cake Slice,6,300.00,Card,1800.00
+9,2025-12-03,Notebook,1,0.00,Other,0.00
+10,2025-12-10,Fresh Juice,2,249.99,Card,499.98
